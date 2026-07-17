@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horizon Foods | Pure   Fresh Every Day.</title>
+<meta name="description" content="Horizon Foods delivers -fresh milk, curd, paneer, ghee, cheese and more — produced under strict hygiene standards and delivered through an unbroken cold chain, straight from farm to home.">
+<meta name="keywords" content="Horizon Foods, dairy products, fresh milk, paneer, ghee, curd, cheese, cold chain dairy, farm to home milk">
+<meta name="author" content="Horizon Foods">
+<link rel="canonical" href="https://www.horizonfoods.example/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Horizon Foods">
+<meta property="og:title" content="Horizon Foods | Pure Dairy. Fresh Every Day.">
+<meta property="og:description" content="Fresh dairy, delivered daily. Explore Horizon Foods' range of milk, paneer, ghee, cheese and more — crafted with care, delivered with trust.">
+<meta property="og:image" content="https://www.horizonfoods.example/og-image.jpg">
+<meta property="og:url" content="https://www.horizonfoods.example/">
+<meta property="og:locale" content="en_IN">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Horizon Foods | Pure Dairy. Fresh Every Day.">
+<meta name="twitter:description" content="Fresh dairy products, delivered daily through an unbroken cold chain.">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Horizon Foods",
+  "url": "https://www.horizonfoods.example/",
+  "logo":"images/logo.png",
+  "description": "Horizon Foods produces and delivers fresh, hygienic, premium dairy products from farm to home.",
+  "sameAs": [
+    "https://www.facebook.com/horizonfoods",
+    "https://www.instagram.com/horizonfoods",
+    "https://twitter.com/horizonfoods",
+    "https://www.youtube.com/horizonfoods"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-98765-43210",
+    "contactType": "customer service",
+    "areaServed": "IN",
+    "availableLanguage": ["en", "hi"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Horizon Foods milk delivered daily?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Milk is collected each morning and delivered the same day through our temperature-controlled cold chain." }
+    },
+    {
+      "@type": "Question",
+      "name": "Are Horizon Foods products chemical-free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every batch is tested for adulterants, antibiotics and purity before it leaves our facility." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which cities does Horizon Foods currently deliver to?",
+      "acceptedAnswer": { "@type": "Answer", "text": "We are launching in select cities first. Join our list to be notified when we reach your neighbourhood." }
+    }
+  ]
+}
+</script>
+
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --white:#ffffff;
+  --mist:#F5FAFC;
+  --ink:#0B2545;
+  --ink-soft:#3B5170;
+  --blue-deep:#0A5FA0;
+  --blue:#1C7FC4;
+  --blue-light:#DCEFFB;
+  --green:#2E9E5B;
+  --green-light:#E4F6EB;
+  --line:#E3EDF3;
+  --shadow: 0 20px 50px -20px rgba(10,95,160,0.25);
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --radius-sm: 10px;
+  --wrap: 1180px;
+  --ff-display: 'Fraunces', Georgia, serif;
+  --ff-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ff-mono: 'IBM Plex Mono', monospace;
+  --ease: cubic-bezier(.22,.68,0,1);
+}
+
+@font-face{
+  font-family:'Fraunces'; src: local('Georgia'); font-display: swap;
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; font-family:var(--ff-body); color:var(--ink); background:var(--white);
+  -webkit-font-smoothing:antialiased; line-height:1.6; overflow-x:hidden;
+}
+img{max-width:100%;display:block;}
+a{color:inherit; text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{font-family:var(--ff-display); margin:0; font-weight:600; color:var(--ink); letter-spacing:-0.01em;}
+.wrap{max-width:var(--wrap); margin:0 auto; padding:0 24px;}
+.eyebrow{
+  font-family:var(--ff-mono); text-transform:uppercase; letter-spacing:.14em; font-size:.72rem;
+  color:var(--green); display:inline-flex; align-items:center; gap:8px; font-weight:600; margin-bottom:14px;
+}
+.eyebrow::before{content:''; width:22px; height:2px; background:var(--green); border-radius:2px;}
+.section{padding:100px 0;}
+.section-head{max-width:640px; margin-bottom:56px;}
+.section-head p{color:var(--ink-soft); font-size:1.05rem; margin-top:14px;}
+.section-alt{background:var(--mist);}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+}
+
+/* reveal on scroll */
+.reveal{opacity:0; transform:translateY(28px); transition:opacity .8s var(--ease), transform .8s var(--ease);}
+.reveal.in{opacity:1; transform:translateY(0);}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  padding:16px 30px; border-radius:100px; font-weight:600; font-size:.95rem;
+  border:1px solid transparent; transition: transform .35s var(--ease), box-shadow .35s var(--ease), background .3s;
+  white-space:nowrap;
+}
+.btn-primary{background:var(--blue-deep); color:#fff; box-shadow:0 14px 30px -10px rgba(10,95,160,.55);}
+.btn-primary:hover{transform:translateY(-3px); box-shadow:0 20px 36px -12px rgba(10,95,160,.6);}
+.btn-outline{background:rgba(255,255,255,.08); color:#fff; border-color:rgba(255,255,255,.55); backdrop-filter:blur(6px);}
+.btn-outline:hover{background:rgba(255,255,255,.18); transform:translateY(-3px);}
+.btn-ghost{background:var(--green-light); color:var(--green);}
+.btn-ghost:hover{background:var(--green); color:#fff;}
+
+/* ============ Products
+Quality
+Cold Chain
+Our Farms
+Gallery
+Contact ============ */
+header{
+  position:fixed; top:0; left:0; right:0; z-index:1000;
+  transition: background .4s var(--ease), box-shadow .4s var(--ease), padding .3s;
+  padding:20px 0;
+}
+header.scrolled{ background:rgba(255,255,255,.85); backdrop-filter: blur(14px); box-shadow:0 8px 30px -18px rgba(11,37,69,.25); padding:12px 0;}
+.nav{display:flex; align-items:center; justify-content:space-between;}
+.logo{display:flex; align-items:center; gap:10px; font-family:var(--ff-display); font-weight:700; font-size:1.3rem; color:var(--white); transition:color .4s;}
+header.scrolled .logo{color:var(--ink);}
+.logo .mark{width:38px;height:38px;flex:0 0 auto;}
+.nav-links{display:flex; align-items:center; gap:34px;}
+.nav-links a{
+  font-size:.92rem; font-weight:600; color:rgba(255,255,255,.88); position:relative; padding:6px 0; transition:color .4s;
+}
+header.scrolled .nav-links a{color:var(--ink-soft);}
+.nav-links a::after{content:''; position:absolute; left:0; bottom:0; height:2px; width:0; background:var(--green); transition:width .3s var(--ease);}
+.nav-links a:hover::after{width:100%;}
+.nav-links a:hover{color:var(--green);}
+.nav-cta{display:flex; align-items:center; gap:14px;}
+.nav-cta .btn{padding:12px 24px; font-size:.85rem;}
+.burger{display:none; flex-direction:column; gap:5px; background:none; border:0; padding:6px; z-index:1200;}
+.burger span{width:26px; height:2.5px; background:var(--white); border-radius:2px; transition:.35s;}
+header.scrolled .burger span{background:var(--ink);}
+.burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg);}
+
+.mobile-menu{
+  position:fixed; inset:0; background:var(--white); z-index:1100; display:flex; flex-direction:column;
+  justify-content:center; align-items:center; gap:28px; transform:translateY(-100%); transition:transform .5s var(--ease);
+}
+.mobile-menu.open{transform:translateY(0);}
+.mobile-menu a{font-family:var(--ff-display); font-size:1.8rem; color:var(--ink);}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative; min-height:100svh; display:flex; align-items:flex-end;
+  background:
+    linear-gradient(180deg, rgba(6,32,58,.35) 0%, rgba(6,32,58,.55) 55%, rgba(4,22,41,.86) 100%),
+    radial-gradient(ellipse at 20% 10%, rgba(46,158,91,.35), transparent 45%),
+    linear-gradient(120deg, #0A4A7C, #0B5FA5 45%, #12719c 100%);
+  overflow:hidden;
+  padding-bottom:0;
+}
+.hero-grain{position:absolute; inset:0; background-image:radial-gradient(rgba(255,255,255,.09) 1px, transparent 1px); background-size:3px 3px; opacity:.5; mix-blend-mode:overlay; pointer-events:none;}
+.hero-field{
+  position:absolute; inset:0; opacity:.5;
+}
+.hero-field svg{width:100%; height:100%; object-fit:cover;}
+.hero-inner{position:relative; z-index:2; width:100%; padding:180px 0 120px;}
+.hero-badge{
+  display:inline-flex; align-items:center; gap:10px; padding:9px 18px; border-radius:100px;
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.3); backdrop-filter:blur(8px);
+  color:#fff; font-family:var(--ff-mono); font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; margin-bottom:26px;
+}
+.hero-badge .dot{width:7px;height:7px;border-radius:50%; background:#4ADE80; box-shadow:0 0 0 4px rgba(74,222,128,.25); animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.3);}}
+.hero h1{
+  color:#fff; font-size:clamp(2.6rem, 7vw, 5.4rem); line-height:1.02; max-width:920px; font-weight:600;
+}
+.hero h1 em{font-style:italic; color:#BFEFD3;}
+.hero p{color:rgba(255,255,255,.86); font-size:1.15rem; max-width:520px; margin:26px 0 40px;}
+.hero-ctas{display:flex; gap:16px; flex-wrap:wrap;}
+.hero-stats{
+  display:flex; gap:44px; margin-top:76px; padding-top:32px; border-top:1px solid rgba(255,255,255,.22); flex-wrap:wrap;
+}
+.hero-stats div strong{display:block; font-family:var(--ff-display); font-size:2rem; color:#fff;}
+.hero-stats div span{color:rgba(255,255,255,.72); font-size:.82rem; font-family:var(--ff-mono);}
+.scroll-cue{
+  position:absolute; right:32px; bottom:32px; z-index:2; display:flex; flex-direction:column; align-items:center; gap:10px;
+  color:rgba(255,255,255,.7); font-family:var(--ff-mono); font-size:.68rem; letter-spacing:.15em; text-transform:uppercase;
+}
+.scroll-cue .line{width:1px; height:46px; background:linear-gradient(180deg, rgba(255,255,255,.9), transparent); animation:scrolldown 1.8s infinite;}
+@keyframes scrolldown{0%{transform:scaleY(0); transform-origin:top;}50%{transform:scaleY(1); transform-origin:top;}50.01%{transform-origin:bottom;}100%{transform:scaleY(0); transform-origin:bottom;}}
+
+.wave-divider{display:block; width:100%; line-height:0;}
+.wave-divider svg{width:100%; height:auto; display:block;}
+
+/* ============ Horizon Foods is built on one promise—
+bringing families the freshest and safest dairy products directly from trusted farms.
+
+Every litre of milk passes through strict quality testing, temperature-controlled processing and hygienic packaging before reaching your home.
+
+From milk collection to delivery, every step is designed to preserve freshness, nutrition and taste. ============ */
+.about-grid{display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center;}
+.about-visual{position:relative; border-radius:var(--radius-lg); overflow:hidden; aspect-ratio:4/5; background:linear-gradient(160deg, var(--blue-light), var(--white)); border:1px solid var(--line);}
+.about-visual .glass-card{
+  position:absolute; bottom:24px; left:24px; right:24px; background:rgba(255,255,255,.65); backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,.6); border-radius:var(--radius-md); padding:20px 22px; box-shadow:var(--shadow);
+}
+.about-visual .glass-card strong{font-family:var(--ff-display); font-size:1.5rem; color:var(--blue-deep); display:block;}
+.about-visual .glass-card span{font-size:.82rem; color:var(--ink-soft);}
+.about-text p{color:var(--ink-soft); font-size:1.05rem; margin-bottom:20px;}
+.pill-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:28px;}
+.pill{
+  display:flex; align-items:center; gap:8px; padding:9px 16px; border-radius:100px; background:var(--green-light);
+  color:var(--green); font-size:.82rem; font-weight:600;
+}
+
+/* ============ PROMISE / VALUE GRID ============ */
+.value-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+.value-card{
+  background:var(--white); border:1px solid var(--line); border-radius:var(--radius-md); padding:32px 26px;
+  transition:transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s;
+}
+.value-card:hover{transform:translateY(-8px); box-shadow:var(--shadow); border-color:transparent;}
+.value-card .icon{
+  width:52px; height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center;
+  background:var(--blue-light); color:var(--blue-deep); margin-bottom:20px;
+}
+.value-card h3{font-size:1.15rem; margin-bottom:10px;}
+.value-card p{color:var(--ink-soft); font-size:.92rem;}
+
+/* ============ FARM TO HOME TIMELINE ============ */
+.flow{display:flex; gap:0; margin-top:20px; overflow-x:auto; padding-bottom:12px; scrollbar-width:none;}
+.flow::-webkit-scrollbar{display:none;}
+.flow-step{
+  flex:1 1 220px; min-width:220px; position:relative; padding:0 26px 0 0;
+}
+.flow-step:not(:last-child)::after{
+  content:''; position:absolute; top:26px; right:0; width:100%; height:2px; background:repeating-linear-gradient(90deg, var(--line) 0 8px, transparent 8px 14px);
+}
+.flow-num{
+  width:52px;height:52px;border-radius:50%; background:var(--blue-deep); color:#fff; display:flex; align-items:center; justify-content:center;
+  font-family:var(--ff-display); font-size:1.2rem; position:relative; z-index:2; margin-bottom:20px;
+}
+.flow-step h4{font-size:1.02rem; margin-bottom:8px;}
+.flow-step p{color:var(--ink-soft); font-size:.88rem;}
+
+/* ============ PRODUCTS ============ */
+.product-tabs{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:36px;}
+.chip{
+  padding:9px 18px; border-radius:100px; border:1px solid var(--line); background:#fff; font-size:.82rem; font-weight:600; color:var(--ink-soft);
+  transition:.3s;
+}
+.chip.active, .chip:hover{background:var(--blue-deep); color:#fff; border-color:var(--blue-deep);}
+.product-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(258px,1fr)); gap:26px;}
+.product-card{
+  background:#fff; border:1px solid var(--line); border-radius:var(--radius-md); overflow:hidden; position:relative;
+  transition:transform .45s var(--ease), box-shadow .45s var(--ease);
+  display:flex; flex-direction:column;
+}
+.product-card:hover{transform:translateY(-8px); box-shadow:var(--shadow);}
+.product-media{
+  aspect-ratio:1/1; position:relative; display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(155deg, var(--blue-light) 0%, var(--mist) 60%, var(--green-light) 130%);
+}
+.product-media svg{width:100%; height:100%; color:var(--blue-deep); opacity:.85; transition:transform .5s var(--ease);}
+.product-card:hover .product-media svg{transform:scale(1.08) rotate(-2deg);}
+.badge-soon{
+  position:absolute; top:14px; right:14px; background:var(--ink); color:#fff; font-family:var(--ff-mono);
+  font-size:.62rem; letter-spacing:.08em; text-transform:uppercase; padding:6px 11px; border-radius:100px;
+}
+.product-body{padding:20px 20px 22px; display:flex; flex-direction:column; gap:10px; flex:1;}
+.product-body h3{font-size:1.08rem;}
+.product-body p{color:var(--ink-soft); font-size:.86rem; flex:1;}
+.pack-sizes{display:flex; gap:6px; flex-wrap:wrap;}
+.pack-sizes span{
+  font-family:var(--ff-mono); font-size:.68rem; color:var(--blue-deep); background:var(--blue-light); padding:4px 9px; border-radius:6px;
+}
+
+/* ============ WHY CHOOSE ============ */
+.why-wrap{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start;}
+.why-list{display:flex; flex-direction:column; gap:2px;}
+.why-item{
+  display:flex; gap:20px; padding:26px 0; border-bottom:1px solid var(--line);
+}
+.why-item .num{font-family:var(--ff-mono); color:var(--green); font-size:.85rem; padding-top:4px;}
+.why-item h4{font-size:1.08rem; margin-bottom:6px;}
+.why-item p{color:var(--ink-soft); font-size:.9rem;}
+.why-visual{
+  border-radius:var(--radius-lg); background:linear-gradient(160deg,#0A4A7C,#12719c); padding:44px 36px; color:#fff; position:sticky; top:110px;
+  overflow:hidden;
+}
+.why-visual::before{content:''; position:absolute; width:260px; height:260px; background:radial-gradient(circle, rgba(46,158,91,.5), transparent 70%); top:-80px; right:-80px;}
+.why-visual h3{color:#fff; font-size:1.6rem; margin-bottom:16px; position:relative;}
+.why-visual p{color:rgba(255,255,255,.8); font-size:.95rem; position:relative; margin-bottom:26px;}
+.meter{position:relative;}
+.meter-row{display:flex; justify-content:space-between; font-family:var(--ff-mono); font-size:.72rem; margin-bottom:8px; color:rgba(255,255,255,.85);}
+.meter-track{height:8px; border-radius:100px; background:rgba(255,255,255,.18); overflow:hidden; margin-bottom:22px;}
+.meter-fill{height:100%; border-radius:100px; background:linear-gradient(90deg,#4ADE80,#BFEFD3); width:0%; transition:width 1.4s var(--ease);}
+
+/* ============ QUALITY & SAFETY ============ */
+.quality-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+.quality-card{
+  border-radius:var(--radius-md); padding:30px 26px; background:#fff; border:1px solid var(--line); text-align:left;
+}
+.quality-card .badge-icon{
+  width:60px;height:60px;border-radius:16px; background:var(--green-light); color:var(--green); display:flex; align-items:center; justify-content:center; margin-bottom:18px;
+}
+.quality-card h3{font-size:1.1rem; margin-bottom:10px;}
+.quality-card p{color:var(--ink-soft); font-size:.9rem;}
+.cert-row{display:flex; gap:14px; flex-wrap:wrap; margin-top:44px; align-items:center;}
+.cert-pill{
+  display:flex; align-items:center; gap:10px; border:1px dashed var(--line); border-radius:100px; padding:10px 18px; font-size:.82rem; color:var(--ink-soft); font-weight:600;
+}
+
+/* ============ GALLERY ============ */
+.gallery-grid{
+  display:grid; grid-template-columns:repeat(4, 1fr); grid-auto-rows:150px; gap:14px;
+}
+.gallery-item{
+  border-radius:var(--radius-sm); overflow:hidden; position:relative; background:linear-gradient(150deg, var(--blue-light), var(--green-light));
+  display:flex; align-items:center; justify-content:center; color:var(--blue-deep); transition:transform .4s var(--ease);
+}
+.gallery-item:hover{transform:scale(0.97);}
+.gallery-item svg{width:34px;height:34px; opacity:.7;}
+.gallery-item.big{grid-column:span 2; grid-row:span 2;}
+.gallery-item .tag{position:absolute; bottom:10px; left:12px; font-family:var(--ff-mono); font-size:.65rem; color:var(--blue-deep); background:rgba(255,255,255,.75); padding:4px 9px; border-radius:100px;}
+
+/* ============ TESTIMONIALS ============ */
+.testi-track{display:flex; gap:22px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:10px; scrollbar-width:none;}
+.testi-track::-webkit-scrollbar{display:none;}
+.testi-card{
+  scroll-snap-align:start; min-width:320px; max-width:340px; background:#fff; border:1px solid var(--line); border-radius:var(--radius-md);
+  padding:30px 26px;
+}
+.stars{color:#F5B301; letter-spacing:2px; margin-bottom:14px; font-size:.9rem;}
+.testi-card p{color:var(--ink-soft); font-size:.94rem; margin-bottom:20px;}
+.testi-person{display:flex; align-items:center; gap:12px;}
+.avatar{width:42px;height:42px;border-radius:50%; background:linear-gradient(135deg,var(--blue),var(--green)); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; font-family:var(--ff-display);}
+.testi-person strong{display:block; font-size:.88rem;}
+.testi-person span{font-size:.76rem; color:var(--ink-soft);}
+
+/* ============ FAQ ============ */
+.faq-list{max-width:760px;}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%; background:none; border:0; padding:22px 0; display:flex; justify-content:space-between; align-items:center;
+  text-align:left; font-family:var(--ff-display); font-size:1.05rem; color:var(--ink);
+}
+.faq-q .plus{width:26px;height:26px;border-radius:50%; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; flex:0 0 auto; transition:.35s; font-size:1rem; color:var(--blue-deep);}
+.faq-item.open .plus{transform:rotate(135deg); background:var(--blue-deep); color:#fff; border-color:var(--blue-deep);}
+.faq-a{max-height:0; overflow:hidden; transition:max-height .45s var(--ease);}
+.faq-a p{color:var(--ink-soft); font-size:.92rem; padding-bottom:22px; max-width:640px;}
+
+/* ============ CONTACT ============ */
+.contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px;}
+.form-field{margin-bottom:20px;}
+.form-field label{display:block; font-size:.8rem; font-weight:600; color:var(--ink-soft); margin-bottom:8px;}
+.form-field input, .form-field textarea, .form-field select{
+  width:100%; padding:14px 16px; border-radius:var(--radius-sm); border:1px solid var(--line); background:#fff; font-family:inherit; font-size:.95rem; color:var(--ink);
+  transition:border-color .3s, box-shadow .3s;
+}
+.form-field input:focus, .form-field textarea:focus, .form-field select:focus{
+  outline:none; border-color:var(--blue-deep); box-shadow:0 0 0 4px var(--blue-light);
+}
+.form-row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+.form-note{font-size:.78rem; color:var(--ink-soft); margin-top:6px;}
+.contact-info-card{
+  background:linear-gradient(160deg,#0A4A7C,#12719c); border-radius:var(--radius-lg); padding:38px 32px; color:#fff; margin-bottom:24px;
+}
+.contact-info-card h3{color:#fff; font-size:1.3rem; margin-bottom:18px;}
+.info-row{display:flex; gap:14px; align-items:flex-start; margin-bottom:16px;}
+.info-row .ic{width:38px;height:38px; border-radius:10px; background:rgba(255,255,255,.14); display:flex; align-items:center; justify-content:center; flex:0 0 auto;}
+.info-row strong{display:block; font-size:.88rem;}
+.info-row span{font-size:.82rem; color:rgba(255,255,255,.75);}
+.map-placeholder{
+  border-radius:var(--radius-lg); border:1px solid var(--line); background:
+    repeating-linear-gradient(45deg, var(--mist), var(--mist) 10px, #fff 10px, #fff 20px);
+  aspect-ratio:16/10; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:var(--ink-soft); text-align:center; padding:20px;
+}
+.map-placeholder svg{width:40px;height:40px; color:var(--blue-deep);}
+
+/* ============ FOOTER ============ */
+footer{background:#062038; color:rgba(255,255,255,.75); padding:80px 0 30px;}
+.footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px; padding-bottom:50px; border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-logo{display:flex; align-items:center; gap:10px; font-family:var(--ff-display); font-size:1.3rem; color:#fff; margin-bottom:16px;}
+.footer-grid p{font-size:.88rem; line-height:1.7;}
+.footer-grid h4{color:#fff; font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; margin-bottom:18px; font-family:var(--ff-body); font-weight:700;}
+.footer-grid ul li{margin-bottom:12px; font-size:.88rem;}
+.footer-grid ul a:hover{color:#fff;}
+.social-row{display:flex; gap:10px; margin-top:20px;}
+.social-row a{
+  width:38px; height:38px; border-radius:50%; border:1px solid rgba(255,255,255,.2); display:flex; align-items:center; justify-content:center;
+  transition:.3s;
+}
+.social-row a:hover{background:var(--green); border-color:var(--green); transform:translateY(-3px);}
+.footer-bottom{display:flex; justify-content:space-between; align-items:center; padding-top:26px; font-size:.78rem; flex-wrap:wrap; gap:12px;}
+
+/* ============ WHATSAPP FLOAT ============ */
+.wa-float{
+  position:fixed; bottom:26px; right:26px; z-index:900; width:60px; height:60px; border-radius:50%;
+  background:#25D366; display:flex; align-items:center; justify-content:center; box-shadow:0 14px 30px -8px rgba(37,211,102,.6);
+  animation:floaty 3s ease-in-out infinite;
+}
+.wa-float svg{width:30px;height:30px; color:#fff;}
+@keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 980px){
+  .about-grid, .why-wrap, .contact-grid{grid-template-columns:1fr; gap:40px;}
+  .value-grid{grid-template-columns:repeat(2,1fr);}
+  .quality-grid{grid-template-columns:1fr 1fr;}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);}
+  .gallery-item.big{grid-column:span 2;}
+  .why-visual{position:static;}
+}
+@media (max-width: 760px){
+  .nav-links, .nav-cta .btn-primary{display:none;}
+  .burger{display:flex;}
+  .section{padding:70px 0;}
+  .hero-inner{padding:150px 0 90px;}
+  .value-grid{grid-template-columns:1fr;}
+  .quality-grid{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr; gap:30px;}
+  .hero-stats{gap:28px;}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG ICON DEFS -->
+<svg width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="ic-bottle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M9 2h6M9.5 2v3.5L7 8.5v11A1.5 1.5 0 0 0 8.5 21h7a1.5 1.5 0 0 0 1.5-1.5v-11l-2.5-3V2M7.5 11h9"/></symbol>
+<symbol id="ic-tub" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M5 8h14l-1.3 11.2a2 2 0 0 1-2 1.8H8.3a2 2 0 0 1-2-1.8L5 8Z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M4 6h16M9 6V4h6v2"/></symbol>
+<symbol id="ic-block" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M4 8l4-3h8l4 3"/></symbol>
+<symbol id="ic-jar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M8 3h8v3.5c0 .8.5 1.4 1 2 .8 1 1 2 1 4v7a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-7c0-2 .2-3 1-4 .5-.6 1-1.2 1-2V3Z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M6 11h12"/></symbol>
+<symbol id="ic-wedge" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M3 18 12 4l9 14H3Z"/><circle cx="10" cy="14" r=".8" fill="currentColor"/><circle cx="14" cy="16" r=".8" fill="currentColor"/><circle cx="12" cy="11" r=".8" fill="currentColor"/></symbol>
+<symbol id="ic-glass" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M7 4h10l-1 15a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1L7 4Z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M7.6 9h8.8"/></symbol>
+<symbol id="ic-pouch" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M6 8c0-2.5 1.5-4 6-4s6 1.5 6 4v9a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V8Z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M9 8h6"/></symbol>
+<symbol id="ic-cup" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M6 9h12l-1.2 9.5a2 2 0 0 1-2 1.5H9.2a2 2 0 0 1-2-1.5L6 9Z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M5 9h14l-1-3H6l-1 3Z"/></symbol>
+<symbol id="ic-cone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M12 2c2.5 0 4.5 2 4.5 4.5S14.5 11 12 11 7.5 9 7.5 6.5 9.5 2 12 2Z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M9 11l2.3 10 .7 1 .7-1L15 11"/></symbol>
+<symbol id="ic-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M20 4S8 4 5 12c-2 5 1 9 6 8 9-2 9-16 9-16Z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M5 19 15 9"/></symbol>
+<symbol id="ic-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M12 2 4 5v6c0 5.2 3.4 9.4 8 11 4.6-1.6 8-5.8 8-11V5l-8-3Z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M8.5 12l2.3 2.3L15.5 9"/></symbol>
+<symbol id="ic-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M3 7h11v9H3z"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="17.5" cy="18" r="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+<symbol id="ic-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M12 2v20M4.5 6l15 12M19.5 6l-15 12"/></symbol>
+<symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M12 7v5l3.5 2"/></symbol>
+<symbol id="ic-drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M12 3s7 8 7 12.5A7 7 0 0 1 5 15.5C5 11 12 3 12 3Z"/></symbol>
+<symbol id="ic-cow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M4 10c0-3 2-5 4-5 1 0 1.5.5 2 1 .5-.5 1-1 2-1 2 0 4 2 4 5 0 1-.5 2-1 3v4a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-4c-.5-1-1-2-1-3Z"/><circle cx="9.5" cy="10.5" r=".7" fill="currentColor"/><circle cx="14.5" cy="10.5" r=".7" fill="currentColor"/></symbol>
+<symbol id="ic-flask" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M9 2h6M10 2v6.5L4.5 18a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 8.5V2"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M7.5 15h9"/></symbol>
+<symbol id="ic-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M12 22s7-7.5 7-12.5A7 7 0 0 0 5 9.5C5 14.5 12 22 12 22Z"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+<symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="m3.5 6.5 8.5 7 8.5-7"/></symbol>
+<symbol id="ic-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M6 3h3l1.5 4.5L8.5 9.5a12 12 0 0 0 6 6l2-2L21 15v3a2 2 0 0 1-2 2C10.5 20 4 13.5 4 5a2 2 0 0 1 2-2Z"/></symbol>
+<symbol id="ic-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.1.2-1.3 0-.1-.2-.2-.4-.3ZM12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2Z"/></symbol>
+</defs>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header">
+  <div class="wrap nav">
+    <a href="#home" class="logo"><svg class="mark" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.5" d="M12 2s7 8 7 12.5A7 7 0 0 1 5 14.5C5 10 12 2 12 2Z"/><path stroke="#2E9E5B" stroke-width="1.5" d="M9 15c1 1.2 2 1.6 3.2 1.4"/></svg>Horizon Foods</a>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#why">Why Us</a>
+      <a href="#quality">Quality</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">Contact Us</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#products">Products</a>
+  <a href="#why">Why Us</a>
+  <a href="#quality">Quality</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-grain"></div>
+  <svg class="hero-field" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M0 620 Q150 560 300 610 T600 600 T900 630 T1200 590 V800 H0 Z" fill="rgba(255,255,255,0.06)"/>
+    <path d="M0 680 Q200 630 400 670 T800 660 T1200 650 V800 H0 Z" fill="rgba(255,255,255,0.08)"/>
+  </svg>
+  <div class="wrap hero-inner">
+    <span class="hero-badge"><span class="dot"></span> Fresh &middot; Cold-Chain Delivered</span>
+    <h1><h1>
+Fresh Products,<br>
+Delivered with <em>Purity</em>,<br>
+Powered by Trust.
+</h1>
+
+<p>
+Experience premium milk, curd, paneer, ghee, butter and cheese made from carefully selected farms, processed under world-class hygiene standards and delivered fresh to your family every day.
+</p>
+
+<div class="hero-ctas">
+<a href="#products" class="btn btn-primary">Explore Products</a>
+
+<a href="#contact" class="btn btn-outline">
+Become a Distributor
+</a>
+</div></h1>
+    <p>From family-run farms to your doorstep in one unbroken cold chain — Horizon Foods brings honest, hygienic, wholesome dairy products to your table, every single morning.</p>
+    <div class="hero-ctas">
+      <a href="#products" class="btn btn-primary">View Products</a>
+      <a href="#contact" class="btn btn-outline">Contact Us</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>100%</strong><span>Farm Sourced</span></div>
+      <div><strong>&lt;24H</strong><span>Farm to Door</span></div>
+      <div><strong>14+</strong><span>Dairy Products</span></div>
+      <div><strong>0</strong><span>Preservatives Added</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</section>
+<div class="wave-divider"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="#ffffff" d="M0,64 C240,10 480,10 720,40 C960,70 1200,70 1440,20 L1440,90 L0,90 Z"/></svg></div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="about-visual reveal">
+      <svg width="100%" height="100%" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="400" height="500" fill="url(#g1)"/>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DCEFFB"/><stop offset="1" stop-color="#E4F6EB"/></linearGradient></defs>
+        <use href="#ic-cow" x="140" y="150" width="120" height="120" color="#0A5FA0" opacity="0.75"/>
+      </svg>
+      <div class="glass-card">
+        <strong>Est. Family Dairy</strong>
+        <span>Three generations of dairy farming, now brought to your city.</span>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow">About Horizon Foods</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem); margin-bottom:20px;">Rooted on the farm. Built for the modern home.</h2>
+      <p>Horizon Foods began with a simple belief: dairy should taste the way it did generations ago — honest, wholesome, and untouched by shortcuts. We partner directly with dairy farmers who share that belief, so every litre of milk we bottle carries the same care it was milked with.</p>
+      <p>From our chilling centres to your refrigerator, every step is measured, tested, and timed — because freshness isn't a promise we make once, it's one we keep daily.</p>
+      <div class="pill-row">
+        <span class="pill"><svg width="16" height="16"><use href="#ic-leaf"/></svg> No Preservatives</span>
+        <span class="pill"><svg width="16" height="16"><use href="#ic-shield"/></svg> Lab Tested Daily</span>
+        <span class="pill"><svg width="16" height="16"><use href="#ic-truck"/></svg> Cold Chain Logistics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUR PROMISE ============ -->
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Promise</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">Four commitments behind every bottle</h2>
+      <p>We built Horizon Foods around promises we can prove, not just print on a label.</p>
+    </div>
+    <div class="value-grid">
+      <div class="value-card reveal"><div class="icon"><svg width="26" height="26"><use href="#ic-drop"/></svg></div><h3>Pure Sourcing</h3><p>Milk collected from trusted farms, chilled within hours of milking to lock in freshness.</p></div>
+      <div class="value-card reveal"><div class="icon"><svg width="26" height="26"><use href="#ic-flask"/></svg></div><h3>Rigorous Testing</h3><p>Every batch screened for purity, fat content and adulterants before packaging.</p></div>
+      <div class="value-card reveal"><div class="icon"><svg width="26" height="26"><use href="#ic-snow"/></svg></div><h3>Unbroken Cold Chain</h3><p>Temperature-controlled transport from chilling centre to your doorstep, no exceptions.</p></div>
+      <div class="value-card reveal"><div class="icon"><svg width="26" height="26"><use href="#ic-clock"/></svg></div><h3>Daily Freshness</h3><p>Produced and dispatched on the same day — never stored, never stale.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FARM TO HOME ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Farm to Home</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">One journey, five checkpoints</h2>
+      <p>Traceability at every stage, so freshness is never left to chance.</p>
+    </div>
+    <div class="flow">
+      <div class="flow-step reveal"><div class="flow-num">01</div><h4>Farm Collection</h4><p>Milked at dawn and collected within 2 hours from partner farms.</p></div>
+      <div class="flow-step reveal"><div class="flow-num">02</div><h4>Chilling Centre</h4><p>Rapidly cooled to 4°C to preserve nutrients and taste.</p></div>
+      <div class="flow-step reveal"><div class="flow-num">03</div><h4>Quality Lab</h4><p>Tested for purity, fat and protein content before approval.</p></div>
+      <div class="flow-step reveal"><div class="flow-num">04</div><h4>Hygienic Packing</h4><p>Automated, sealed packaging that never touches human hands.</p></div>
+      <div class="flow-step reveal"><div class="flow-num">05</div><h4>Cold Delivery</h4><p>Refrigerated vans deliver to your door, same day.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="section section-alt" id="products">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Products</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">A full dairy shelf, one trusted brand</h2>
+      <p>Our launch range is being finalised at our production facility — here's what's coming to a store near you.</p>
+    </div>
+    <div class="product-tabs">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="fresh">Fresh Dairy Products</button>
+      <button class="chip" data-filter="frozen">Frozen &amp; Chilled</button>
+      <button class="chip" data-filter="pantry">Pantry &amp; Powder</button>
+    </div>
+    <div class="product-grid" id="productGrid"><!-- injected by JS --></div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section class="section" id="why">
+  <div class="wrap why-wrap">
+    <div class="reveal">
+      <span class="eyebrow">Why Choose Horizon Foods</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem); margin-bottom:8px;">Trust, delivered daily</h2>
+      <div class="why-list">
+        <div class="why-item"><span class="num">01</span><div><h4>Direct Farm Partnerships</h4><p>No middlemen — we work directly with dairy farmers for full traceability and fair pricing.</p></div></div>
+        <div class="why-item"><span class="num">02</span><div><h4>Same-Day Freshness</h4><p>Milk collected today is on your doorstep tomorrow morning, never held in storage.</p></div></div>
+        <div class="why-item"><span class="num">03</span><div><h4>Third-Party Lab Testing</h4><p>Independent labs verify every batch meets FSSAI purity standards.</p></div></div>
+        <div class="why-item"><span class="num">04</span><div><h4>Hygiene-First Facilities</h4><p>Automated processing lines minimise human contact from farm to pack.</p></div></div>
+        <div class="why-item"><span class="num">05</span><div><h4>Transparent Sourcing</h4><p>Every pack carries a batch code you can trace back to its source farm.</p></div></div>
+      </div>
+    </div>
+    <div class="why-visual reveal">
+      <h3>Freshness, measured.</h3>
+      <p>We track freshness the way a chef tracks seasoning — precisely, and every single day.</p>
+      <div class="meter">
+        <div class="meter-row"><span>Farm-to-Chill Time</span><span>&lt; 2 hrs</span></div>
+        <div class="meter-track"><div class="meter-fill" data-width="96"></div></div>
+        <div class="meter-row"><span>Cold Chain Integrity</span><span>99.8%</span></div>
+        <div class="meter-track"><div class="meter-fill" data-width="99"></div></div>
+        <div class="meter-row"><span>Batch Purity Pass Rate</span><span>100%</span></div>
+        <div class="meter-track"><div class="meter-fill" data-width="100"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUALITY & SAFETY ============ -->
+<section class="section section-alt" id="quality">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Quality &amp; Safety</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">Hygiene isn't a step. It's the whole process.</h2>
+      <p>From the farm gate to your fridge, every checkpoint is built around one goal — dairy you can trust without a second thought.</p>
+    </div>
+    <div class="quality-grid">
+      <div class="quality-card reveal"><div class="badge-icon"><svg width="28" height="28"><use href="#ic-shield"/></svg></div><h3>FSSAI-Aligned Standards</h3><p>Our facilities are designed to meet and exceed national food safety benchmarks.</p></div>
+      <div class="quality-card reveal"><div class="badge-icon"><svg width="28" height="28"><use href="#ic-flask"/></svg></div><h3>In-House &amp; Independent Testing</h3><p>Dual-layer testing for adulterants, antibiotics and microbial safety on every batch.</p></div>
+      <div class="quality-card reveal"><div class="badge-icon"><svg width="28" height="28"><use href="#ic-snow"/></svg></div><h3>Temperature-Controlled Storage</h3><p>Chilling and storage units maintained at optimal temperatures around the clock.</p></div>
+      <div class="quality-card reveal"><div class="badge-icon"><svg width="28" height="28"><use href="#ic-truck"/></svg></div><h3>Sealed Cold Transport</h3><p>Insulated, refrigerated vehicles keep products fresh throughout delivery.</p></div>
+      <div class="quality-card reveal"><div class="badge-icon"><svg width="28" height="28"><use href="#ic-leaf"/></svg></div><h3>Zero Harmful Additives</h3><p>No synthetic preservatives, no shortcuts — just clean, honest dairy.</p></div>
+      <div class="quality-card reveal"><div class="badge-icon"><svg width="28" height="28"><use href="#ic-pin"/></svg></div><h3>Batch-Level Traceability</h3><p>Every pack is coded back to its source farm and processing date.</p></div>
+    </div>
+    <div class="cert-row reveal">
+      <span class="cert-pill"><svg width="16" height="16"><use href="#ic-shield"/></svg> FSSAI Compliance (in progress)</span>
+      <span class="cert-pill"><svg width="16" height="16"><use href="#ic-flask"/></svg> ISO 22000 (targeted)</span>
+      <span class="cert-pill"><svg width="16" height="16"><use href="#ic-leaf"/></svg> HACCP Aligned Process</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Gallery</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">A glimpse into Horizon Foods</h2>
+      <p>Farm visuals and facility photography are being captured for our launch — placeholders shown below.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item big reveal"><svg width="60" height="60"><use href="#ic-cow"/></svg><span class="tag">Partner Farms</span></div>
+      <div class="gallery-item reveal"><svg><use href="#ic-drop"/></svg><span class="tag">Fresh Milk</span></div>
+      <div class="gallery-item reveal"><svg><use href="#ic-flask"/></svg><span class="tag">Quality Lab</span></div>
+      <div class="gallery-item reveal"><svg><use href="#ic-truck"/></svg><span class="tag">Cold Delivery</span></div>
+      <div class="gallery-item reveal"><svg><use href="#ic-snow"/></svg><span class="tag">Chilling Unit</span></div>
+      <div class="gallery-item reveal"><svg><use href="#ic-wedge"/></svg><span class="tag">Cheese Line</span></div>
+      <div class="gallery-item reveal"><svg><use href="#ic-cone"/></svg><span class="tag">Ice Cream</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Customer Voices</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">What early tasters are saying</h2>
+    </div>
+    <div class="testi-track">
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><p>"The milk tastes the way it did at my grandmother's house — genuinely fresh, not just 'not spoiled'."</p><div class="testi-person"><div class="avatar">A</div><div><strong>Aditi Rao</strong><span>Early Access Customer</span></div></div></div>
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><p>"Loved the paneer sample — firm texture, clean taste, and it held up beautifully in curry."</p><div class="testi-person"><div class="avatar">R</div><div><strong>Rohit Malhotra</strong><span>Home Chef</span></div></div></div>
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><p>"Their cold-chain delivery is no joke — the pack was ice-cold at 7am, right on schedule."</p><div class="testi-person"><div class="avatar">S</div><div><strong>Sana Iqbal</strong><span>Early Access Customer</span></div></div></div>
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><p>"Finally a dairy brand that explains its process instead of just claiming 'pure' on the label."</p><div class="testi-person"><div class="avatar">V</div><div><strong>Vikram Shah</strong><span>Nutrition Coach</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">Common questions</h2>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item reveal">
+        <button class="faq-q">Is Horizon Foods milk delivered daily?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Yes. Milk is collected each morning and delivered the same day through our temperature-controlled cold chain, so it reaches you within hours of processing.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Are Horizon Foods products chemical-free?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Every batch is tested for adulterants, antibiotics and purity before it leaves our facility, and we add no synthetic preservatives to our fresh dairy products range.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Which cities does Horizon Foods deliver to?<span class="plus">+</span></button>
+        <div class="faq-a"><p>We're launching in select cities first. Share your details in the contact form and we'll notify you as soon as we reach your neighbourhood.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">How is packaging kept hygienic?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Our packaging lines are automated and sealed, so products are filled and sealed without direct human contact.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Can I subscribe for regular daily delivery?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Subscription delivery is planned for launch. Register your interest through our contact form to be first in line.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section-alt" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Get in Touch</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem); margin-bottom:24px;">Let's talk fresh dairy products</h2>
+      <form id="contactForm">
+        <div class="form-row">
+          <div class="form-field"><label for="fname">Full Name</label><input id="fname" type="text" placeholder="Your name" required></div>
+          <div class="form-field"><label for="fphone">Phone Number</label><input id="fphone" type="tel" placeholder="+91 00000 00000" required></div>
+        </div>
+        <div class="form-field"><label for="femail">Email Address</label><input id="femail" type="email" placeholder="you@example.com" required></div>
+        <div class="form-field"><label for="ftopic">I'm interested in</label>
+          <select id="ftopic">
+            <option>Home Delivery Subscription</option>
+            <option>Bulk / Wholesale Orders</option>
+            <option>Franchise / Distribution</option>
+            <option>General Enquiry</option>
+          </select>
+        </div>
+        <div class="form-field"><label for="fmsg">Message</label><textarea id="fmsg" rows="4" placeholder="Tell us a little about what you need..."></textarea></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+        <p class="form-note" id="formNote">We typically respond within one business day.</p>
+      </form>
+    </div>
+    <div class="reveal">
+      <div class="contact-info-card">
+        <h3>Reach us directly</h3>
+        <div class="info-row"><div class="ic"><svg width="18" height="18" color="#fff"><use href="#ic-phone"/></svg></div><div><strong>+91 98765 43210</strong><span>Mon–Sat, 9am–7pm</span></div></div>
+        <div class="info-row"><div class="ic"><svg width="18" height="18" color="#fff"><use href="#ic-mail"/></svg></div><div><strong>hello@horizonfoods.example</strong><span>General enquiries</span></div></div>
+        <div class="info-row"><div class="ic"><svg width="18" height="18" color="#fff"><use href="#ic-pin"/></svg></div><div><strong>Horizon Foods Facility</strong><span>Processing &amp; Distribution Hub</span></div></div>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path stroke="#fff" stroke-width="1.5" d="M15 8.5h2V5h-2a4 4 0 0 0-4 4v2H9v3.5h2V21h3v-6.5h2.3l.7-3.5H14V9c0-.3.2-.5.5-.5Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="#fff" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" stroke="#fff" stroke-width="1.5"/><circle cx="17" cy="7" r="1" fill="#fff"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path stroke="#fff" stroke-width="1.5" d="M21 5.5c-.7.4-1.5.6-2.3.8a3.3 3.3 0 0 0-5.6 3v.8A9.3 9.3 0 0 1 5.8 6.8s-3 6.5 3.5 9.3a10 10 0 0 1-6 1.6c6.5 3.7 14.5 0 14.5-8.4v-.6c.8-.5 1.4-1.2 2-2Z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="3" stroke="#fff" stroke-width="1.5"/><path d="M11 10l4 2-4 2v-4Z" fill="#fff"/></svg></a>
+        </div>
+      </div>
+      <div class="map-placeholder">
+        <svg><use href="#ic-pin"/></svg>
+        <strong>Interactive map coming soon</strong>
+        <span style="font-size:.8rem;">Embed your Google Maps https://<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d242096.08761654494!2d73.8557952!3d18.5401344!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdb5d784229647d%3A0x169b8bdf2dbe1f02!2sFunde%20Farms%2C%20Wagholi!5e0!3m2!1sen!2sin!4v1784230741705!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.5" d="M12 2s7 8 7 12.5A7 7 0 0 1 5 14.5C5 10 12 2 12 2Z"/></svg>Horizon Foods</div>
+        <p>Pure dairy. Produced with care, delivered with trust — every single day.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path stroke="#fff" stroke-width="1.5" d="M15 8.5h2V5h-2a4 4 0 0 0-4 4v2H9v3.5h2V21h3v-6.5h2.3l.7-3.5H14V9c0-.3.2-.5.5-.5Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="#fff" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" stroke="#fff" stroke-width="1.5"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path stroke="#fff" stroke-width="1.5" d="M21 5.5c-.7.4-1.5.6-2.3.8a3.3 3.3 0 0 0-5.6 3v.8A9.3 9.3 0 0 1 5.8 6.8s-3 6.5 3.5 9.3a10 10 0 0 1-6 1.6c6.5 3.7 14.5 0 14.5-8.4v-.6c.8-.5 1.4-1.2 2-2Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#quality">Quality &amp; Safety</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Milk &amp; Curd</a></li>
+          <li><a href="#products">Paneer &amp; Cheese</a></li>
+          <li><a href="#products">Ghee &amp; Butter</a></li>
+          <li><a href="#products">Ice Cream</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>+91 98765 43210</li>
+          <li>hello@horizonfoods.example</li>
+          <li><a href="#contact">Send a message →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Horizon Foods. All rights reserved.</span>
+      <span>Crafted with care for a fresher tomorrow.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a class="wa-float" href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg><use href="#ic-whatsapp"/></svg>
+</a>
+
+<script>
+/* ---------- Product Data ---------- */
+const products = [
+{
+name:"Fresh Milk",
+cat:"fresh",
+image:"images/products/milk.png",
+desc:"Fresh, hygienic milk delivered daily."
+},
+{
+name:"Curd",
+cat:"fresh",
+image:"images/products/curd.png",
+desc:"Thick and creamy curd made from fresh milk."
+},
+{
+name:"Paneer",
+cat:"fresh",
+image:"images/products/paneer.png",
+desc:"Soft and protein-rich paneer."
+},
+{
+name:"Ghee",
+cat:"pantry",
+image:"images/products/ghee.png",
+desc:"Pure cow ghee with rich aroma."
+},
+{
+name:"Butter",
+cat:"fresh",
+image:"images/products/butter.png",
+desc:"Fresh creamy butter."
+},
+{
+name:"Cheese",
+cat:"fresh",
+image:"images/products/cheese.png",
+desc:"Premium quality cheese."
+},
+{
+name:"Ice Cream",
+cat:"frozen",
+image:"images/products/icecream.png",
+desc:"Delicious creamy ice cream."
+}
+];
+
+const grid = document.getElementById('productGrid');
+function renderProducts(filter){
+  grid.innerHTML = products
+    .filter(p => filter === 'all' || p.cat === filter)
+    .map(p => `
+      <div class="product-card reveal in">
+        <div class="product-media">
+          <img src="${p.image}" alt="${p.name}">
+          <span class="badge-soon">Coming Soon</span>
+        </div>
+        <div class="product-body">
+          <h3>${p.name}</h3>
+          <p>${p.desc}</p>
+          <div class="pack-sizes">
+<span>Premium</span>
+<span>Fresh</span>
+</div>
+        </div>
+      </div>
+    `).join('');
+}
+renderProducts('all');
+
+document.querySelectorAll('.chip').forEach(chip=>{
+  chip.addEventListener('click', ()=>{
+    document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+    chip.classList.add('active');
+    renderProducts(chip.dataset.filter);
+  });
+});
+
+/* ---------- Header scroll state ---------- */
+const header = document.getElementById('site-header');
+window.addEventListener('scroll', ()=>{
+  header.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+/* ---------- Mobile menu ---------- */
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+burger.addEventListener('click', ()=>{
+  burger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>{
+  burger.classList.remove('open'); mobileMenu.classList.remove('open');
+}));
+
+/* ---------- FAQ accordion ---------- */
+document.querySelectorAll('.faq-item').forEach(item=>{
+  const q = item.querySelector('.faq-q');
+  const a = item.querySelector('.faq-a');
+  q.addEventListener('click', ()=>{
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{
+      i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!isOpen){ item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+  });
+});
+
+/* ---------- Contact form (front-end only) ---------- */
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('formNote').textContent = "Thanks! Your message has been noted — our team will reach out shortly.";
+  this.reset();
+});
+
+/* ---------- Scroll reveal ---------- */
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+  });
+},{threshold:0.12});
+revealEls.forEach(el=>io.observe(el));
+
+/* ---------- Meter fill animation ---------- */
+const meterEls = document.querySelectorAll('.meter-fill');
+const meterIo = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.style.width = entry.target.dataset.width + '%';
+      meterIo.unobserve(entry.target);
+    }
+  });
+},{threshold:0.4});
+meterEls.forEach(el=>meterIo.observe(el));
+
+/* ---------- Lazy-load ready hook (for future real <img>) ---------- */
+document.querySelectorAll('img[data-src]').forEach(img=>{
+  const lazyIo = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.src = entry.target.dataset.src;
+        lazyIo.unobserve(entry.target);
+      }
+    });
+  });
+  lazyIo.observe(img);
+});
+</script>
+</body>
+</html>
